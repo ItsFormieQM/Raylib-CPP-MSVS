@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "ConsoleA.0e88cbd2\\x64\\Debug\\stdlib.obj",
+            "outputs": [
+                "ConsoleA.0e88cbd2\\x64\\Debug\\stdlib.h.obj.dt.module.json",
+                "ConsoleA.0e88cbd2\\x64\\Debug\\stdlib.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,6 @@
+﻿  controls.cpp
+  load_sprite.cpp
+  main.cpp
+  Generating Code...
+LINK : warning LNK4098: defaultlib 'MSVCRT' conflicts with use of other libs; use /NODEFAULTLIB:library
+  ConsoleApplication1.vcxproj -> D:\CODE\ConsoleApplication1\x64\Debug\ConsoleApplication1.exe
