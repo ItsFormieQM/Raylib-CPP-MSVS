@@ -16,6 +16,7 @@ namespace sprite {
 		Image spr_img = LoadImage(fp);
 		Texture2D spr_texture = LoadTextureFromImage(spr_img);
 		UnloadImage(spr_img);
+		SetTextureFilter(spr_texture, TEXTURE_FILTER_POINT);
 		return spr_texture;
 	}
 	Texture2D resize_texture(Texture2D spr_texture, int nw, int nh) {
@@ -24,6 +25,9 @@ namespace sprite {
 
 		ImageResizeNN(&spr_img, nw, nh);
 		Texture2D nspr_texture = LoadTextureFromImage(spr_img);
+		SetTextureFilter(nspr_texture, TEXTURE_FILTER_POINT);
 		return nspr_texture;
 	}
+}
+namespace draw {
 }

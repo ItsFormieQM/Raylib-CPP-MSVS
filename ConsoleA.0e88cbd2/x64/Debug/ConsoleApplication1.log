@@ -1,6 +1,9 @@
-﻿  controls.cpp
-  load_sprite.cpp
-  main.cpp
-  Generating Code...
-LINK : warning LNK4098: defaultlib 'MSVCRT' conflicts with use of other libs; use /NODEFAULTLIB:library
-  ConsoleApplication1.vcxproj -> D:\CODE\ConsoleApplication1\x64\Debug\ConsoleApplication1.exe
+﻿  main.cpp
+D:\CODE\ConsoleApplication1\main.cpp(51,16): error C2065: 'Kris': undeclared identifier
+D:\CODE\ConsoleApplication1\main.cpp(51,29): error C2065: 'Kris': undeclared identifier
+D:\CODE\ConsoleApplication1\main.cpp(51,3): error C2660: 'DrawTextureV': function does not take 2 arguments
+      C:\raylib-6.2_win64_msvc16\include\raylib.h(1480,12):
+      see declaration of 'DrawTextureV'
+      D:\CODE\ConsoleApplication1\main.cpp(51,3):
+      while trying to match the argument list '()'
+  

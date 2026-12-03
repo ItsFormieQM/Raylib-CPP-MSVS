@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "ConsoleA.0e88cbd2\\x64\\Debug\\game.obj",
+            "outputs": [
+                "ConsoleA.0e88cbd2\\x64\\Debug\\game.cpp.obj.dt.module.json",
+                "ConsoleA.0e88cbd2\\x64\\Debug\\game.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
